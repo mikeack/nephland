@@ -35,7 +35,7 @@ this computer and is never part of the published site.
 Click **Publish** when you're ready. It re-runs the leak check, shows what players will newly see,
 stop seeing and find updated, then sends only the player site to GitHub and tells you when it's live.
 
-Publishing also saves a dated copy of `dm/` to **Documents › 50-59 Play › 51 D&D › Nephland › DM Backups**
+Publishing also saves a dated copy of `dm/` to **Documents › 50-59 Play › 52 D&D › Nephland › DM Backups**
 in iCloud, keeping the 10 newest and skipping identical copies. If there's nothing to publish, the
 panel offers **Back up now**, because changes to hidden pins and DM notes never reach the site. To
 restore, copy a dated folder back into this project and name it `dm`.

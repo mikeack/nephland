@@ -557,7 +557,7 @@ def git(*args, timeout=30):
     return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, timeout=timeout, env=env)
 
 
-BACKUP_ROOT = Path.home() / "Documents" / "50-59 Play" / "51 D&D" / "Nephland" / "DM Backups"
+BACKUP_ROOT = Path.home() / "Documents" / "50-59 Play" / "52 D&D" / "Nephland" / "DM Backups"
 BACKUP_KEEP = 10
 BACKUP_NAME = re.compile(r"\d{4}-\d{2}-\d{2} \d{2}-\d{2}-\d{2}")
 
