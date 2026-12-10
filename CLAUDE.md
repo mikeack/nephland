@@ -157,3 +157,5 @@ The result still copies the source map's layout, so check the source's terms bef
   names and descriptions. They contain DM secrets, so keep them out of the repo.
 - Real data goes in `dm/` (start with `cp -R sample dm`). Never edit `docs/` by hand.
 - Style: plain, short commit messages (e.g. "Reveal Hommlet").
+- Names and spellings: check @dm/canon.md (private, so it exists only on Mike's Mac). Copy
+  Mike's spelling exactly, and ask him about any name that is in neither that file nor Notion.

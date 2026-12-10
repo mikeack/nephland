@@ -557,7 +557,14 @@ def git(*args, timeout=30):
     return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, timeout=timeout, env=env)
 
 
-BACKUP_ROOT = Path.home() / "Documents" / "50-59 Play" / "52 D&D" / "Nephland" / "DM Backups"
+def find_backup_root():
+    """The iCloud Nephland folder, found by name so renumbering "NN D&D" doesn't break backups."""
+    play = Path.home() / "Documents" / "50-59 Play"
+    found = sorted(play.glob("* D&D/Nephland")) if play.is_dir() else []
+    return (found[0] if found else play / "53 D&D" / "Nephland") / "DM Backups"
+
+
+BACKUP_ROOT = find_backup_root()
 BACKUP_KEEP = 10
 BACKUP_NAME = re.compile(r"\d{4}-\d{2}-\d{2} \d{2}-\d{2}-\d{2}")
 
